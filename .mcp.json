@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "houtini-lm": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@houtini/lm"
+      ],
+      "env": {
+        "HOUTINI_LM_ENDPOINT_URL": "http://localhost:8080"
+      }
+    }
+  }
+}
